@@ -1,0 +1,151 @@
+/* Application-shell composition built from the shared design tokens. */
+.page-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background: var(--sayo-colors-canvas);
+}
+
+.page-shell > main {
+  flex: 1;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: var(--sayo-z-index-toast);
+  top: var(--sayo-spacing-md);
+  left: var(--sayo-spacing-md);
+  transform: translateY(-200%);
+  padding: var(--sayo-spacing-sm) var(--sayo-spacing-md);
+  border-radius: var(--sayo-radius-md);
+  background: var(--sayo-colors-surface);
+  box-shadow: var(--sayo-shadows-elevated);
+  color: var(--sayo-colors-text);
+  font-weight: var(--sayo-typography-font-weight-semibold);
+  text-decoration: none;
+  transition: transform var(--sayo-transitions-fast);
+}
+
+.skip-link:focus {
+  transform: translateY(var(--sayo-spacing-zero));
+}
+
+.site-header {
+  z-index: var(--sayo-z-index-header);
+  border-bottom: var(--sayo-borders-subtle) solid var(--sayo-colors-border);
+  background: var(--sayo-colors-surface);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sayo-spacing-md);
+  min-height: var(--sayo-controls-large-height);
+}
+
+.site-header__brand {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.site-header nav {
+  margin-inline-start: auto;
+}
+
+.site-header__navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sayo-spacing-sm);
+  list-style: none;
+}
+
+.site-header__link {
+  display: inline-flex;
+  padding: var(--sayo-spacing-xs) var(--sayo-spacing-sm);
+  border-radius: var(--sayo-radius-pill);
+  color: var(--sayo-colors-text-subtle);
+  font-size: var(--sayo-typography-font-size-sm);
+  font-weight: var(--sayo-typography-font-weight-medium);
+  text-decoration: none;
+  transition:
+    background-color var(--sayo-transitions-standard),
+    color var(--sayo-transitions-standard);
+}
+
+.site-header__link:hover,
+.site-header__link.is-active {
+  background: var(--sayo-colors-primary-soft);
+  color: var(--sayo-colors-primary-hover);
+}
+
+.page-shell > footer {
+  margin-top: auto;
+  border-top: var(--sayo-borders-subtle) solid var(--sayo-colors-border);
+  background: var(--sayo-colors-surface-muted);
+}
+
+.page-shell > footer > div {
+  width: 100%;
+  max-width: var(--sayo-layout-content-wide);
+  margin-inline: auto;
+  padding-inline: var(--sayo-layout-page-inset);
+}
+
+.page-shell > footer > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sayo-spacing-2xl);
+  padding-block: var(--sayo-spacing-3xl);
+}
+
+.page-shell > footer section,
+.page-shell > footer nav {
+  min-inline-size: var(--sayo-layout-footer-column);
+}
+
+.page-shell > footer h2 {
+  color: var(--sayo-colors-text);
+  font-family: var(--sayo-typography-font-family-display);
+  font-size: var(--sayo-typography-font-size-lg);
+  font-weight: var(--sayo-typography-font-weight-semibold);
+  line-height: var(--sayo-typography-line-height-snug);
+}
+
+.page-shell > footer p,
+.page-shell > footer a {
+  color: var(--sayo-colors-text-subtle);
+  font-size: var(--sayo-typography-font-size-sm);
+  line-height: var(--sayo-typography-line-height-relaxed);
+}
+
+.page-shell > footer a {
+  text-underline-offset: var(--sayo-spacing-2xs);
+  transition: color var(--sayo-transitions-standard);
+}
+
+.page-shell > footer a:hover {
+  color: var(--sayo-colors-primary-hover);
+}
+
+.page-shell > footer ul {
+  display: grid;
+  gap: var(--sayo-spacing-xs);
+  list-style: none;
+}
+
+.page-shell > footer > div + div {
+  border-top: var(--sayo-borders-subtle) solid var(--sayo-colors-border);
+  padding-block: var(--sayo-spacing-md);
+}
+
+.page-shell > footer > div + div > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--sayo-spacing-xs) var(--sayo-spacing-lg);
+}

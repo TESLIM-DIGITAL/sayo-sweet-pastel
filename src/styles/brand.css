@@ -1,0 +1,34 @@
+/* Text placeholders for brand assets that will be replaced after brand art is available. */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--sayo-controls-default-height);
+  padding-inline: var(--sayo-spacing-sm);
+  border-radius: var(--sayo-radius-pill);
+  background: var(--sayo-colors-primary-soft);
+  color: var(--sayo-colors-primary-hover);
+  font-family: var(--sayo-typography-font-family-display);
+  font-size: var(--sayo-typography-font-size-lg);
+  font-weight: var(--sayo-typography-font-weight-bold);
+  letter-spacing: var(--sayo-typography-letter-spacing-wide);
+  line-height: var(--sayo-typography-line-height-compact);
+}
+
+.brand-wordmark {
+  color: var(--sayo-colors-text);
+  font-family: var(--sayo-typography-font-family-display);
+  font-size: var(--sayo-typography-font-size-lg);
+  font-weight: var(--sayo-typography-font-weight-semibold);
+  letter-spacing: var(--sayo-typography-letter-spacing-wide);
+  line-height: var(--sayo-typography-line-height-compact);
+  text-transform: uppercase;
+}
+
+.brand-signature {
+  color: var(--sayo-colors-primary-hover);
+  font-family: var(--sayo-typography-font-family-display);
+  font-size: var(--sayo-typography-font-size-2xl);
+  font-style: italic;
+  line-height: var(--sayo-typography-line-height-snug);
+}

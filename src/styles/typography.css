@@ -1,0 +1,131 @@
+/* Semantic text components and their shared editorial hierarchy. */
+.heading {
+  margin: var(--sayo-spacing-zero);
+  color: var(--sayo-colors-text);
+  font-family: var(--sayo-typography-font-family-display);
+  font-weight: var(--sayo-typography-font-weight-semibold);
+  letter-spacing: var(--sayo-typography-letter-spacing-compact);
+  line-height: var(--sayo-typography-line-height-compact);
+}
+
+.heading--xl {
+  font-size: var(--sayo-typography-font-size-xl);
+}
+
+.heading--2xl {
+  font-size: var(--sayo-typography-font-size-2xl);
+}
+
+.heading--3xl {
+  font-size: var(--sayo-typography-font-size-3xl);
+}
+
+.heading--4xl {
+  font-size: var(--sayo-typography-font-size-4xl);
+}
+
+.heading--5xl {
+  font-size: var(--sayo-typography-font-size-5xl);
+}
+
+.heading--6xl {
+  font-size: var(--sayo-typography-font-size-6xl);
+}
+
+.heading--muted {
+  color: var(--sayo-colors-text-subtle);
+}
+
+.heading--accent {
+  color: var(--sayo-colors-primary-hover);
+}
+
+.heading--align-left,
+.text--align-left {
+  text-align: left;
+}
+
+.heading--align-center,
+.text--align-center {
+  text-align: center;
+}
+
+.heading--align-right,
+.text--align-right {
+  text-align: right;
+}
+
+.text {
+  margin: var(--sayo-spacing-zero);
+  color: var(--sayo-colors-text);
+}
+
+.text--sm {
+  font-size: var(--sayo-typography-font-size-sm);
+}
+
+.text--md {
+  font-size: var(--sayo-typography-font-size-md);
+}
+
+.text--lg {
+  font-size: var(--sayo-typography-font-size-lg);
+}
+
+.text--default {
+  color: var(--sayo-colors-text);
+}
+
+.text--muted {
+  color: var(--sayo-colors-text-subtle);
+}
+
+.text--soft {
+  color: var(--sayo-colors-text-soft);
+}
+
+.text--accent {
+  color: var(--sayo-colors-primary-hover);
+}
+
+.text--weight-regular {
+  font-weight: var(--sayo-typography-font-weight-regular);
+}
+
+.text--weight-medium {
+  font-weight: var(--sayo-typography-font-weight-medium);
+}
+
+.text--weight-semibold {
+  font-weight: var(--sayo-typography-font-weight-semibold);
+}
+
+.text--leading-normal {
+  line-height: var(--sayo-typography-line-height-normal);
+}
+
+.text--leading-relaxed {
+  line-height: var(--sayo-typography-line-height-relaxed);
+}
+
+.label {
+  display: block;
+  color: var(--sayo-colors-text);
+  font-size: var(--sayo-typography-font-size-sm);
+  font-weight: var(--sayo-typography-font-weight-semibold);
+  letter-spacing: var(--sayo-typography-letter-spacing-wide);
+  line-height: var(--sayo-typography-line-height-normal);
+  text-transform: uppercase;
+}
+
+.label--muted {
+  color: var(--sayo-colors-text-subtle);
+}
+
+.label__required {
+  color: var(--sayo-colors-error);
+}
+
+.caption {
+  letter-spacing: var(--sayo-typography-letter-spacing-normal);
+}

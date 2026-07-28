@@ -1,0 +1,65 @@
+/* Shared loading, empty, error, and page-introduction treatments. */
+.empty-state,
+.loading-state,
+.error-state {
+  max-width: var(--sayo-layout-content-narrow);
+  margin-inline: auto;
+}
+
+.empty-state__action,
+.error-state__action {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--sayo-spacing-xs);
+}
+
+.loading-state__indicator {
+  width: var(--sayo-controls-compact-height);
+  height: var(--sayo-controls-compact-height);
+  border: var(--sayo-borders-strong) solid var(--sayo-colors-border-strong);
+  border-radius: var(--sayo-radius-pill);
+  border-top-color: var(--sayo-colors-primary);
+  animation: loading-state-spin var(--sayo-motion-spinner) linear infinite;
+}
+
+.error-state {
+  border-color: var(--sayo-colors-error);
+  background: var(--sayo-colors-error-soft);
+}
+
+.error-state .heading {
+  color: var(--sayo-colors-error);
+}
+
+.page-header {
+  max-width: var(--sayo-layout-content-narrow);
+}
+
+.page-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sayo-spacing-sm);
+  padding-top: var(--sayo-spacing-xs);
+}
+
+.page-header--align-center {
+  margin-inline: auto;
+}
+
+.page-header--align-center .page-header__actions {
+  justify-content: center;
+}
+
+.page-header--align-right {
+  margin-inline-start: auto;
+}
+
+.page-header--align-right .page-header__actions {
+  justify-content: flex-end;
+}
+
+@keyframes loading-state-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
