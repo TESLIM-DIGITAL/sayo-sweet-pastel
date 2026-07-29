@@ -1,9 +1,25 @@
+import About from '../sections/About';
+import CallsToAction from '../sections/CallsToAction';
+import FeaturedProducts from '../sections/FeaturedProducts';
+import Hero from '../sections/Hero';
+import Introduction from '../sections/Introduction';
+import LifestylePreview from '../sections/LifestylePreview';
+
 /**
- * Home remains intentionally unbuilt until the content layer is complete.
- * It still owns the primary page landmark required by the application shell.
+ * Homepage composition. Content and presentation remain in their respective
+ * configuration and section layers.
  */
 function Home() {
-  return <main id="main-content" />;
+  return (
+    <main className="home-page" id="main-content">
+      <Hero />
+      <Introduction />
+      <FeaturedProducts />
+      <LifestylePreview />
+      <About />
+      <CallsToAction />
+    </main>
+  );
 }
 
 export default Home;
