@@ -20,79 +20,94 @@ export const productCategories = [
     label: 'Cupcakes',
   },
   {
-    id: 'parfaits',
-    label: 'Parfaits',
+    id: 'macarons',
+    label: 'Macarons',
   },
   {
-    id: 'banana-bread',
-    label: 'Banana Bread',
+    id: 'cookies',
+    label: 'Cookies',
   },
 ];
 
+/**
+ * Temporary pre-launch catalog. Image paths intentionally live beneath the
+ * placeholders directory so production photography can replace them without
+ * changing product-card logic.
+ */
 export const products = [
   {
-    id: 'red-velvet-cake',
-    name: 'Red Velvet Celebration Cake',
+    id: 'strawberry-shortcake',
+    name: 'Strawberry Shortcake',
     category: 'cakes',
     description:
-      'Moist red velvet sponge layered with smooth cream cheese frosting for birthdays and celebrations.',
-    price: 45000,
-    image: '/images/products/red-velvet-cake.webp',
-    alt: 'Red Velvet Celebration Cake',
+      'Tender vanilla sponge layered with strawberry compote and cloud-soft cream for an effortlessly celebratory slice.',
+    price: 47500,
+    image: '/images/products/placeholders/strawberry-shortcake.webp',
+    alt: 'Temporary placeholder image for a strawberry shortcake',
+    isPlaceholder: true,
     featured: true,
-    available: true,
+    available: false,
+    availabilityLabel: 'Launching soon',
   },
 
   {
-    id: 'chocolate-fudge-cake',
-    name: 'Chocolate Fudge Cake',
+    id: 'vanilla-celebration-cake',
+    name: 'Vanilla Celebration Cake',
     category: 'cakes',
     description:
-      'Rich chocolate sponge covered in silky chocolate buttercream.',
-    price: 40000,
-    image: '/images/products/chocolate-fudge-cake.webp',
-    alt: 'Chocolate Fudge Cake',
+      'A classic vanilla cake with a delicate buttercream finish, made for birthdays, milestones, and every lovely in-between.',
+    price: 42500,
+    image: '/images/products/placeholders/vanilla-celebration-cake.webp',
+    alt: 'Temporary placeholder image for a vanilla celebration cake',
+    isPlaceholder: true,
     featured: true,
-    available: true,
+    available: false,
+    availabilityLabel: 'Launching soon',
   },
 
   {
-    id: 'vanilla-cupcakes',
-    name: 'Vanilla Cupcakes',
+    id: 'chocolate-cupcakes',
+    name: 'Chocolate Cupcakes',
     category: 'cupcakes',
     description:
-      'Soft vanilla cupcakes finished with smooth buttercream swirls.',
-    price: 7500,
-    image: '/images/products/vanilla-cupcakes.webp',
-    alt: 'Vanilla Cupcakes',
+      'Rich cocoa cupcakes topped with a silky chocolate swirl and a little moment of everyday indulgence.',
+    price: 8500,
+    image: '/images/products/placeholders/chocolate-cupcakes.webp',
+    alt: 'Temporary placeholder image for chocolate cupcakes',
+    isPlaceholder: true,
     featured: false,
-    available: true,
+    available: false,
+    availabilityLabel: 'Launching soon',
   },
 
   {
-    id: 'strawberry-parfait',
-    name: 'Strawberry Parfait',
-    category: 'parfaits',
+    id: 'pastel-macarons',
+    name: 'Pastel Macarons',
+    category: 'macarons',
     description:
-      'Creamy strawberry parfait layered with whipped cream and crunchy toppings.',
-    price: 3500,
-    image: '/images/products/strawberry-parfait.webp',
-    alt: 'Strawberry Parfait',
+      'A light, colorful assortment of crisp almond shells and creamy centers, boxed for sharing or keeping close.',
+    price: 9500,
+    image: '/images/products/placeholders/pastel-macarons.webp',
+    alt: 'Temporary placeholder image for a box of pastel macarons',
+    isPlaceholder: true,
     featured: true,
-    available: true,
+    available: false,
+    availabilityLabel: 'Launching soon',
   },
 
   {
-    id: 'banana-bread',
-    name: 'Classic Banana Bread',
-    category: 'banana-bread',
+    id: 'butter-cookies',
+    name: 'Butter Cookies',
+    category: 'cookies',
     description:
-      'Freshly baked banana bread made from ripe bananas and premium ingredients.',
-    price: 1500,
-    image: '/images/products/banana-bread.webp',
-    alt: 'Classic Banana Bread',
-    featured: true,
-    available: true,
+      'Delicate, buttery cookies with a tender crumb and a simple sweetness suited to tea, gifting, and slow afternoons.',
+    price: 6500,
+    image: '/images/products/placeholders/butter-cookies.webp',
+    alt: 'Temporary placeholder image for butter cookies',
+    isPlaceholder: true,
+    featured: false,
+    available: false,
+    availabilityLabel: 'Launching soon',
   },
 ];
 

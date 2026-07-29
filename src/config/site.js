@@ -50,6 +50,16 @@ export const site = {
     rights: 'All rights reserved.',
   },
 
+  footer: {
+    navigationHeading: 'Explore',
+
+    contactHeading: 'Stay in touch',
+
+    instagramLabel: 'Instagram',
+
+    origin: 'Made with care in Nigeria.',
+  },
+
   deployment: {
     environment: 'production',
 

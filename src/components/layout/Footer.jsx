@@ -37,7 +37,7 @@ function Footer() {
             id="footer-navigation-heading"
             className="mb-4 text-sm font-semibold uppercase tracking-wide text-slate-900"
           >
-            Navigation
+            {site.footer.navigationHeading}
           </h2>
 
           <ul className="space-y-3">
@@ -67,7 +67,7 @@ function Footer() {
             id="footer-contact-heading"
             className="mb-4 text-sm font-semibold uppercase tracking-wide text-slate-900"
           >
-            Contact
+            {site.footer.contactHeading}
           </h2>
 
           <ul className="space-y-3">
@@ -86,9 +86,8 @@ function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-slate-600 transition-colors duration-200 hover:text-pink-600"
-                aria-label="Visit our Instagram profile"
               >
-                Instagram
+                {site.footer.instagramLabel}
               </a>
             </li>
           </ul>
@@ -103,7 +102,7 @@ function Footer() {
           </p>
 
           <p className="text-sm text-slate-500">
-            Crafted with care in Nigeria.
+            {site.footer.origin}
           </p>
         </div>
       </div>
