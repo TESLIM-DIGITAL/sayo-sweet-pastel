@@ -20,8 +20,8 @@ export const productCategories = [
     label: 'Cupcakes',
   },
   {
-    id: 'macarons',
-    label: 'Macarons',
+    id: 'pastries',
+    label: 'Pastries',
   },
   {
     id: 'cookies',
@@ -83,7 +83,7 @@ export const products = [
   {
     id: 'pastel-macarons',
     name: 'Pastel Macarons',
-    category: 'macarons',
+    category: 'pastries',
     description:
       'A light, colorful assortment of crisp almond shells and creamy centers, boxed for sharing or keeping close.',
     price: 9500,

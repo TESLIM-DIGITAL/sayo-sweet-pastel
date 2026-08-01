@@ -1,9 +1,18 @@
+import ProductGrid from '../sections/ProductGrid';
+
 /**
- * Shop remains intentionally unbuilt until the content layer is complete.
- * It still owns the primary page landmark required by the application shell.
+ * Shop page composition.
+ *
+ * Owns only the page landmark and section composition.
+ * Product data, editorial copy, and presentation remain delegated to the
+ * configuration layer and reusable sections.
  */
 function Shop() {
-  return <main id="main-content" />;
+  return (
+    <main id="main-content">
+      <ProductGrid />
+    </main>
+  );
 }
 
 export default Shop;

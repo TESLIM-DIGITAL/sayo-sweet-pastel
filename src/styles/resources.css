@@ -1,0 +1,120 @@
+/* ==========================================================================
+   SAYO SWEET PASTEL
+   Reusable Resource & Product Presentation
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Product Card
+   -------------------------------------------------------------------------- */
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card__media {
+  margin-bottom: var(--sayo-spacing-lg);
+}
+
+.product-card__placeholder,
+.product-card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--sayo-radius-md);
+}
+
+.product-card__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sayo-spacing-lg);
+  border: var(--sayo-borders-subtle) dashed var(--sayo-colors-border);
+  background: var(--sayo-colors-surface-muted);
+  text-align: center;
+}
+
+.product-card__image {
+  display: block;
+  object-fit: cover;
+}
+
+.product-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.product-card__category {
+  margin-bottom: var(--sayo-spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--sayo-typography-letter-spacing-wider);
+}
+
+.product-card__title {
+  margin-bottom: var(--sayo-spacing-sm);
+}
+
+.product-card__description {
+  margin-bottom: var(--sayo-spacing-lg);
+  flex: 1;
+}
+
+.product-card__price {
+  margin-bottom: var(--sayo-spacing-sm);
+  color: var(--sayo-colors-primary);
+  font-size: var(--sayo-typography-font-size-lg);
+}
+
+.product-card__availability {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: var(--sayo-spacing-2xs) var(--sayo-spacing-sm);
+  border-radius: var(--sayo-radius-pill);
+  background: var(--sayo-colors-secondary-soft);
+  color: var(--sayo-colors-secondary-hover);
+  font-weight: var(--sayo-typography-font-weight-medium);
+}
+
+/* --------------------------------------------------------------------------
+   Product Grid Support
+   -------------------------------------------------------------------------- */
+
+.product-grid {
+  display: grid;
+  gap: var(--sayo-spacing-xl);
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.product-grid__header {
+  margin-bottom: var(--sayo-spacing-2xl);
+}
+
+.product-grid__items {
+  display: grid;
+  gap: var(--sayo-spacing-xl);
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 48rem) {
+  .product-card__media {
+    margin-bottom: var(--sayo-spacing-md);
+  }
+
+  .product-card__description {
+    margin-bottom: var(--sayo-spacing-md);
+  }
+
+  .product-card__price {
+    font-size: var(--sayo-typography-font-size-md);
+  }
+
+  .product-grid,
+  .product-grid__items {
+    grid-template-columns: 1fr;
+  }
+}
