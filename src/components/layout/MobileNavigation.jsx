@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import MobileMenuButton from './MobileMenuButton';
 import MobileNavigationDrawer from './MobileNavigationDrawer';
@@ -6,24 +6,23 @@ import MobileNavigationDrawer from './MobileNavigationDrawer';
 /**
  * Owns the responsive mobile navigation state.
  *
- * This component coordinates the mobile navigation experience while
- * keeping rendering concerns delegated to child components.
- *
  * Responsibilities:
  * - Own open/closed state
  * - Toggle the mobile menu
  * - Lock body scrolling while the menu is open
+ * - Handle Escape key dismissal
+ * - Manage keyboard focus
  * - Connect the button and drawer
  *
- * Deliberately excluded from this milestone:
- * - Escape key support
- * - Click-outside handling
- * - Focus management
- * - Close-on-navigation
- * - Nested submenu interactions
+ * Deferred:
+ * - Checkout submenu interactions
+ * - Focus trapping
  */
 function MobileNavigation() {
   const [isOpen, setIsOpen] = useState(false);
+
+  const menuButtonRef = useRef(null);
+  const drawerRef = useRef(null);
 
   const handleToggle = () => {
     setIsOpen((previous) => !previous);
@@ -33,6 +32,9 @@ function MobileNavigation() {
     setIsOpen(false);
   };
 
+  /**
+   * Prevent background scrolling while the drawer is open.
+   */
   useEffect(() => {
     const { body } = document;
     const previousOverflow = body.style.overflow;
@@ -46,18 +48,62 @@ function MobileNavigation() {
     };
   }, [isOpen]);
 
-  return (
-  <div className="site-header__mobile-navigation">
-    <MobileMenuButton
-      isOpen={isOpen}
-      onClick={handleToggle}
-    />
+  /**
+   * Close the drawer when Escape is pressed.
+   */
+  useEffect(() => {
+    if (!isOpen) {
+      return undefined;
+    }
 
-    <MobileNavigationDrawer
-      isOpen={isOpen}
-      onClose={handleClose}
-    />
-  </div>
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        handleClose();
+      }
+    };
+
+    document.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen]);
+
+  /**
+   * Manage keyboard focus.
+   *
+   * When the drawer opens:
+   * - Move focus to the first interactive element inside it.
+   *
+   * When it closes:
+   * - Return focus to the hamburger button.
+   */
+  useEffect(() => {
+    if (isOpen) {
+      const firstFocusable = drawerRef.current?.querySelector(
+        'a, button, [tabindex]:not([tabindex="-1"])'
+      );
+
+      firstFocusable?.focus();
+    } else {
+      menuButtonRef.current?.focus();
+    }
+  }, [isOpen]);
+
+  return (
+    <div className="site-header__mobile-navigation">
+      <MobileMenuButton
+        ref={menuButtonRef}
+        isOpen={isOpen}
+        onClick={handleToggle}
+      />
+
+      <MobileNavigationDrawer
+        ref={drawerRef}
+        isOpen={isOpen}
+        onClose={handleClose}
+      />
+    </div>
   );
 }
 

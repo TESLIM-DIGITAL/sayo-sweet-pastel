@@ -1,3 +1,4 @@
+import { forwardRef } from 'react';
 import PropTypes from 'prop-types';
 
 /**
@@ -6,14 +7,21 @@ import PropTypes from 'prop-types';
  * This component is intentionally stateless.
  * It only renders the accessible hamburger button and delegates
  * all behaviour to its parent component.
+ *
+ * The forwarded ref allows the parent component to restore keyboard
+ * focus to the toggle button when the navigation drawer closes.
  */
-function MobileMenuButton({
-  isOpen,
-  onClick,
-  controls = 'mobile-navigation-drawer',
-}) {
+const MobileMenuButton = forwardRef(function MobileMenuButton(
+  {
+    isOpen,
+    onClick,
+    controls = 'mobile-navigation-drawer',
+  },
+  ref
+) {
   return (
     <button
+      ref={ref}
       type="button"
       className="site-header__menu-button"
       aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -22,9 +30,7 @@ function MobileMenuButton({
       onClick={onClick}
     >
       <span
-        className={`site-header__menu-icon${
-          isOpen ? ' is-open' : ''
-        }`}
+        className={`site-header__menu-icon${isOpen ? ' is-open' : ''}`}
         aria-hidden="true"
       >
         <span className="site-header__menu-line" />
@@ -33,7 +39,7 @@ function MobileMenuButton({
       </span>
     </button>
   );
-}
+});
 
 MobileMenuButton.propTypes = {
   controls: PropTypes.string,
