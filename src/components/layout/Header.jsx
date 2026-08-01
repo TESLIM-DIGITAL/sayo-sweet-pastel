@@ -1,19 +1,25 @@
 import { NavLink } from 'react-router-dom';
 
 import BrandWordmark from '../brand/BrandWordmark';
+import DesktopNavigation from './DesktopNavigation';
+import MobileNavigation from './MobileNavigation';
 import { brand } from '../../config/brand';
-import { navigation } from '../../config/navigation';
 import Container from '../ui/Container';
 
 /**
- * Application-level primary navigation. Its links remain configuration driven
- * while its structure stays independent from page content.
+ * Application-level header.
+ *
+ * The header is responsible only for composing the global shell.
+ *
+ * Navigation rendering is delegated to dedicated components:
+ *
+ * - DesktopNavigation
+ * - MobileNavigation
+ *
+ * This keeps the shell simple while allowing each navigation
+ * experience to evolve independently.
  */
 function Header() {
-  const headerNavigation = navigation.filter(
-    (item) => item.showInHeader && item.type !== 'external'
-  );
-
   return (
     <header className="site-header">
       <Container className="site-header__inner" size="wide">
@@ -25,23 +31,9 @@ function Header() {
           <BrandWordmark />
         </NavLink>
 
-        <nav aria-label="Primary navigation">
-          <ul className="site-header__navigation">
-            {headerNavigation.map((item) => (
-              <li key={item.id}>
-                <NavLink
-                  to={item.path}
-                  end={item.path === '/'}
-                  className={({ isActive }) =>
-                    `site-header__link${isActive ? ' is-active' : ''}`
-                  }
-                >
-                  {item.label}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <DesktopNavigation />
+
+        <MobileNavigation />
       </Container>
     </header>
   );

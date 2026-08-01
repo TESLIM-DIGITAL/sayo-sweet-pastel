@@ -58,6 +58,7 @@
   }
 }
 
+/* Mobile layout breakpoint (matches theme.tablet = 48rem) */
 @media (max-width: 48rem) {
   .shop-products__header {
     margin-bottom: var(--sayo-spacing-2xl);
