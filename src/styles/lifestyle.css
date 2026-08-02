@@ -1,0 +1,97 @@
+/* Lifestyle-page composition and pre-launch editorial-media treatments. */
+.lifestyle-page {
+  overflow: clip;
+}
+
+.lifestyle-section-heading {
+  max-width: var(--sayo-layout-content-narrow);
+  margin-bottom: var(--sayo-spacing-2xl);
+}
+
+.lifestyle-articles__grid,
+.lifestyle-reels__grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(var(--sayo-layout-footer-column), 100%), 1fr)
+  );
+  gap: var(--sayo-spacing-lg);
+  margin: var(--sayo-spacing-zero);
+  padding: var(--sayo-spacing-zero);
+  list-style: none;
+}
+
+.lifestyle-article-card,
+.lifestyle-reel-card {
+  display: grid;
+  height: 100%;
+  align-content: start;
+  gap: var(--sayo-spacing-md);
+}
+
+.lifestyle-media {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  place-items: center;
+  border: var(--sayo-borders-subtle) solid var(--sayo-colors-border);
+  border-radius: var(--sayo-radius-md);
+  background: var(--sayo-colors-surface-accent);
+}
+
+.lifestyle-media--placeholder::before,
+.lifestyle-media--placeholder::after {
+  position: absolute;
+  content: '';
+  border-radius: var(--sayo-radius-pill);
+}
+
+.lifestyle-media--placeholder::before {
+  width: 56%;
+  aspect-ratio: 1;
+  background: var(--sayo-colors-primary-soft);
+}
+
+.lifestyle-media--placeholder::after {
+  width: 34%;
+  aspect-ratio: 1;
+  background: var(--sayo-colors-secondary-soft);
+  transform: translate(var(--sayo-spacing-lg), var(--sayo-spacing-lg));
+}
+
+.lifestyle-media__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lifestyle-article-card__media {
+  aspect-ratio: 4 / 3;
+}
+
+.lifestyle-reel-card__media {
+  aspect-ratio: 4 / 5;
+}
+
+.lifestyle-article-card__content,
+.lifestyle-reel-card__content {
+  display: grid;
+  align-content: start;
+}
+
+.lifestyle-article-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sayo-spacing-xs);
+}
+
+@media (max-width: 48rem) {
+  .lifestyle-section-heading {
+    margin-bottom: var(--sayo-spacing-xl);
+  }
+
+  .lifestyle-articles__grid,
+  .lifestyle-reels__grid {
+    grid-template-columns: 1fr;
+  }
+}
