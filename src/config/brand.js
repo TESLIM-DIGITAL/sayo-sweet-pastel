@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Brand Configuration
  * ============================================================================
  *
@@ -12,21 +12,21 @@
  */
 
 export const brand = {
-  name: 'SAYO SWEET PASTEL',
+  name: 'SWEET PASTEL',
 
-  shortName: 'SAYO',
+  shortName: 'SP',
 
-  handle: '@sayosweetpastel',
+  handle: '@sweetpastel',
 
   tagline: 'Handcrafted Cakes & Sweet Moments',
 
   description:
-    'SAYO SWEET PASTEL is a home bakery creating handcrafted cakes, cupcakes, parfaits, banana bread, and delightful pastries designed to make every celebration sweeter.',
+    'SWEET PASTEL is a home bakery creating handcrafted cakes, cupcakes, parfaits, banana bread, and delightful pastries designed to make every celebration sweeter.',
 
   mission:
     'Creating beautiful handcrafted desserts that bring warmth, joy, and unforgettable memories to every celebration.',
 
-  owner: 'Sayo',
+  owner: 'Sweet Pastel',
 
   businessType: 'Home Bakery',
 
@@ -86,15 +86,15 @@ export const contact = {
 };
 
 export const socialLinks = {
-  instagram: 'https://www.instagram.com/sayosweetpastel',
+  instagram: 'https://www.instagram.com/sweetpastel',
 
-  linktree: 'https://linktr.ee/sayosweetpastel',
+  linktree: 'https://linktr.ee/sweetpastel',
 
-  website: 'https://sayosweetpastel.com',
+  website: 'https://sweetpastel.com',
 };
 
 export const seo = {
-  title: 'SAYO SWEET PASTEL',
+  title: 'SWEET PASTEL',
 
   description:
     'Premium handcrafted cakes, cupcakes, parfaits, banana bread, and pastries made with love.',
@@ -108,7 +108,7 @@ export const seo = {
     'birthday cakes',
     'bakery',
     'Nigeria',
-    'SAYO SWEET PASTEL',
+    'SWEET PASTEL',
   ],
 };
 

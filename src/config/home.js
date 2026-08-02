@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Homepage Content Configuration
  * ============================================================================
  *
@@ -19,7 +19,7 @@ export const homeContent = {
     eyebrow: 'Made for your sweetest moments',
     title: 'Thoughtfully made treats for celebrations big and small.',
     description:
-      'From softly iced celebration cakes to little boxes of joy, every Sayo Sweet Pastel order is made to feel personal, polished, and worth gathering around.',
+      'From softly iced celebration cakes to little boxes of joy, every Sweet Pastel order is made to feel personal, polished, and worth gathering around.',
     primaryAction: {
       label: 'Explore the collection',
       href: '/shop',
@@ -36,10 +36,10 @@ export const homeContent = {
   },
 
   introduction: {
-    eyebrow: 'The Sayo Sweet Pastel way',
+    eyebrow: 'The Sweet Pastel way',
     title: 'Desserts with a gentle sense of occasion.',
     description:
-      'Sayo Sweet Pastel brings together joyful flavors, delicate finishes, and the kind of thoughtful details that make a simple moment feel beautifully considered.',
+      'Sweet Pastel brings together joyful flavors, delicate finishes, and the kind of thoughtful details that make a simple moment feel beautifully considered.',
   },
 
   featuredProducts: {
@@ -80,9 +80,9 @@ export const homeContent = {
     eyebrow: 'Made with intention',
     title: 'A home bakery for thoughtful celebrations.',
     description:
-      'Every Sayo Sweet Pastel creation begins with a simple idea: the sweetest memories are often made around a table. Our bakes are designed to bring warmth, beauty, and a little extra ease to those moments.',
+      'Every Sweet Pastel creation begins with a simple idea: the sweetest memories are often made around a table. Our bakes are designed to bring warmth, beauty, and a little extra ease to those moments.',
     image: {
-      src: '/images/home/about-sayo-placeholder.webp',
+      src: '/images/home/about-sweet-pastel-placeholder.webp',
       alt: 'Temporary placeholder of a baker adding a finishing touch to a cake',
       isPlaceholder: true,
     },
@@ -96,7 +96,7 @@ export const homeContent = {
     shop: {
       title: 'Planning something lovely?',
       description:
-        'Explore our placeholder collection while the first Sayo Sweet Pastel menu is being prepared.',
+        'Explore our placeholder collection while the first Sweet Pastel menu is being prepared.',
       action: {
         label: 'Browse the collection',
         href: '/shop',

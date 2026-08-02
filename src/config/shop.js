@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Shop Page Content Configuration
  * ============================================================================
  *
@@ -17,7 +17,7 @@ export const shopContent = {
     title: 'Shop',
 
     description:
-      'Browse the current Sayo Sweet Pastel collection of handcrafted cakes, pastries, cupcakes, cookies, and celebration treats.',
+      'Browse the current Sweet Pastel collection of handcrafted cakes, pastries, cupcakes, cookies, and celebration treats.',
   },
 
   header: {
@@ -33,7 +33,7 @@ export const shopContent = {
     title: 'Our collection is being prepared.',
 
     description:
-      'We are carefully preparing the first Sayo Sweet Pastel collection. Please check back soon for our full menu of handcrafted treats.',
+      'We are carefully preparing the first Sweet Pastel collection. Please check back soon for our full menu of handcrafted treats.',
   },
 };
 

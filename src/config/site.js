@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Site Configuration
  * ============================================================================
  *
@@ -14,33 +14,33 @@
 
 export const site = {
   brand: {
-    name: 'Sayo Sweet Pastel',
+    name: 'Sweet Pastel',
 
-    shortName: 'SSP',
+    shortName: 'SP',
 
     tagline:
       'Curated pastries, baking inspiration, pastel aesthetics and intentional living.',
   },
 
   website: {
-    title: 'Sayo Sweet Pastel',
+    title: 'Sweet Pastel',
 
     description:
-      'Discover handcrafted pastries, celebration cakes, baking inspiration, pastel aesthetics and lifestyle content from Sayo Sweet Pastel.',
+      'Discover handcrafted pastries, celebration cakes, baking inspiration, pastel aesthetics and lifestyle content from Sweet Pastel.',
 
     language: 'en',
 
     locale: 'en_NG',
 
-    domain: 'https://sayosweetpastel.vercel.app',
+    domain: 'https://sweetpastel.vercel.app',
   },
 
   contact: {
-    email: 'busayojemilehin1@gmail.com',
+    email: 'hello@sweetpastel.com',
   },
 
   social: {
-    instagram: 'https://instagram.com/sayosweetpastel',
+    instagram: 'https://instagram.com/sweetpastel',
 
     substack: null,
   },
@@ -67,7 +67,7 @@ export const site = {
      * Current footer branding
      * ------------------------------------------------------------------------
      */
-    copyright: '© 2026 Sayo Sweet Pastel',
+    copyright: '© 2026 Sweet Pastel',
 
     developer: {
       name: 'TESLIM DIGITAL',

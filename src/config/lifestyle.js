@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Lifestyle Content Configuration
  * ============================================================================
  *
@@ -13,7 +13,7 @@ export const lifestyleContent = {
   meta: {
     title: 'Lifestyle Journal',
     description:
-      'Baking notes, soft hosting inspiration, and everyday rituals from Sayo Sweet Pastel.',
+      'Baking notes, soft hosting inspiration, and everyday rituals from Sweet Pastel.',
   },
 
   pageHeader: {
@@ -21,6 +21,22 @@ export const lifestyleContent = {
     title: 'Notes on baking, beauty, and sweeter everyday rituals.',
     description:
       'A gentle collection of recipes, hosting ideas, and creative moments to return to whenever you need a little inspiration.',
+  },
+
+  sections: {
+    articles: {
+      eyebrow: 'Journal notes',
+      title: 'A little more to linger over.',
+      description:
+        'Save these thoughtful notes for the next slow morning, easy gathering, or celebration in the making.',
+    },
+
+    reels: {
+      eyebrow: 'From the kitchen',
+      title: 'Small moments in motion.',
+      description:
+        'A future home for soft, behind-the-scenes glimpses of the details that make each bake feel special.',
+    },
   },
 };
 

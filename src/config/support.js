@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Support & Checkout Configuration
  * ============================================================================
  *
@@ -9,11 +9,23 @@
  */
 
 export const support = {
-  businessHours: {
-    weekdays: 'Monday – Friday | 9:00 AM – 6:00 PM',
-    saturday: 'Saturday | 10:00 AM – 4:00 PM',
-    sunday: 'Closed',
-  },
+  businessHours: [
+    {
+      id: 'weekdays',
+      label: 'Monday–Friday',
+      value: '9:00 AM–6:00 PM',
+    },
+    {
+      id: 'saturday',
+      label: 'Saturday',
+      value: '10:00 AM–4:00 PM',
+    },
+    {
+      id: 'sunday',
+      label: 'Sunday',
+      value: 'Closed',
+    },
+  ],
 
   responseTime: 'Within 24 hours',
 

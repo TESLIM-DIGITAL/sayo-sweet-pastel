@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SAYO SWEET PASTEL
+ * SWEET PASTEL
  * Resources & Product Configuration
  * ============================================================================
  *
@@ -119,7 +119,7 @@ export const resources = [
   {
     id: 1,
     title: 'Instagram',
-    url: 'https://www.instagram.com/sayosweetpastel',
+    url: 'https://www.instagram.com/sweetpastel',
     type: 'external',
     category: 'Social',
     featured: true,
@@ -136,7 +136,7 @@ export const resources = [
 
   {
     id: 3,
-    title: "Sayo's Lifestyle",
+    title: 'Sweet Pastel Lifestyle',
     url: '/lifestyle',
     type: 'internal',
     category: 'Website',
