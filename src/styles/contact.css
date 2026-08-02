@@ -1,0 +1,64 @@
+/* Contact-page composition and operational-detail treatments. */
+.contact-page {
+  overflow: clip;
+}
+
+.contact-section-heading {
+  max-width: var(--sayo-layout-content-narrow);
+  margin-bottom: var(--sayo-spacing-2xl);
+}
+
+.contact-details__list,
+.contact-availability__grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(var(--sayo-layout-footer-column), 100%), 1fr)
+  );
+  gap: var(--sayo-spacing-lg);
+  margin: var(--sayo-spacing-zero);
+  padding: var(--sayo-spacing-zero);
+  list-style: none;
+}
+
+.contact-method-card,
+.contact-availability__card {
+  height: 100%;
+}
+
+.contact-method-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-hours {
+  display: grid;
+  gap: var(--sayo-spacing-sm);
+  margin: var(--sayo-spacing-zero);
+}
+
+.contact-hours__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sayo-spacing-xs) var(--sayo-spacing-md);
+  padding-bottom: var(--sayo-spacing-sm);
+  border-bottom: var(--sayo-borders-subtle) solid var(--sayo-colors-border);
+}
+
+.contact-hours__item:last-child {
+  padding-bottom: var(--sayo-spacing-zero);
+  border-bottom: none;
+}
+
+@media (max-width: 48rem) {
+  .contact-section-heading {
+    margin-bottom: var(--sayo-spacing-xl);
+  }
+
+  .contact-details__list,
+  .contact-availability__grid {
+    grid-template-columns: 1fr;
+  }
+}
